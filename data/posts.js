@@ -39,7 +39,7 @@ const POST_DATA = [
     avatar: '✨',
     author: 'AI 變臉魔法相機（廣告）',
     time: '系統權限請求',
-    caption: '「免費將你變成動漫主角！」需要存取你的 **相簿（Photos）** 及 **臉部特徵** 才能使用。',
+    caption: '「免費將你變成動漫主角！」需要存取你的相簿及臉部特徵才能使用。',
     allowText: '允許存取相簿',
     denyText: '拒絕存取',
     allowTag: '人臉生物特徵 / 相簿內容',
